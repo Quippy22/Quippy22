@@ -1,10 +1,10 @@
 # GitHub data for card.svg — refresh with `cargo run --release -- refresh`
-# generated: 2026-12-03
+# generated: 2026-12-04
 user=Quippy22
 joined=2022-06-05
 repos=10
 followers=2
 stars=0
-commits=1176
-loc=58563
-languages=Rust:2051964,Python:255327,HTML:87704,Lua:47773,CSS:26581,Shell:22134,JavaScript:18695
+commits=1200
+loc=58422
+languages=Rust:1988692,Python:255327,HTML:87704,Lua:47773,CSS:26581,Shell:22134,JavaScript:18695
